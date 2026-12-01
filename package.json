@@ -34,8 +34,8 @@
     "@types/aws-lambda": "^8.10.152"
   },
   "devDependencies": {
-    "@apollo/server": "5.5.2",
-    "@apollo/server-integration-testsuite": "5.5.2",
+    "@apollo/server": "5.5.3",
+    "@apollo/server-integration-testsuite": "5.5.3",
     "@apollo/utils.withrequired": "3.0.0",
     "@changesets/changelog-github": "0.7.0",
     "@changesets/cli": "2.31.1",
@@ -56,7 +56,7 @@
     "@apollo/server": "^5.0.0"
   },
   "volta": {
-    "node": "24.22.3",
+    "node": "24.23.0",
     "npm": "11.21.3"
   }
 }
